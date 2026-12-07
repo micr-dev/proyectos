@@ -74,6 +74,7 @@ raft
 ravenbin-cli
 reddit-cli
 vinted-cli
+xianyu-cli
 remind-me-later
 rental-search
 revisor

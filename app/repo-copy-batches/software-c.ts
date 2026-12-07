@@ -17,6 +17,14 @@ export const softwareBatchC = {
     ],
     languages: ["JavaScript", "CSS", "HTML"],
   },
+  "xianyu-cli": {
+    paragraphs: [
+      "xianyu-cli es un cliente de terminal no oficial para Xianyu (Goofish).",
+      "Permite buscar anuncios, consultar artículos y vendedores, y ver tu cuenta, anuncios y favoritos.",
+      "La CLI en Go integra su motor de sesión y devuelve JSON por defecto para scripts y agentes.",
+    ],
+    languages: ["Go", "Makefile"],
+  },
   "vinted-cli": {
     paragraphs: [
       "vinted-cli es un cliente de terminal no oficial para Vinted.",
