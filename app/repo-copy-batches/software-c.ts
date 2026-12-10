@@ -1,6 +1,14 @@
 import type { RepoDescription } from "../repo-description-types";
 
 export const softwareBatchC = {
+  reacted: {
+    paragraphs: [
+      "Reacted es una web bilingüe que explora cómo reaccionó la gente en X al uso de IA en videojuegos.",
+      "Agrupa los posts recopilados por postura y argumento, con filtros y resúmenes visuales para cada estudio.",
+      "La web explica el método de recogida y etiquetado, las decisiones de privacidad y los límites junto a los datos.",
+    ],
+    languages: ["JavaScript", "CSS", "HTML"],
+  },
   "enquadre": {
     paragraphs: [
       "enquadre es una herramienta de capturas para Windows, macOS y Linux que funciona sin conexión.",
