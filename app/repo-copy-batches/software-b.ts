@@ -99,9 +99,9 @@ export const softwareBatchB = {
   },
   micromail: {
     paragraphs: [
-      "Micromail es un servicio de correo temporal autoalojado construido con Next.js que convierte una única bandeja de Gmail en direcciones desechables ilimitadas leyendo el correo catch-all del dominio a través de la API de Gmail.",
-      "Los proveedores de correo temporal existentes requieren ceder el acceso de tus dominios a terceros o obligan a usar su infraestructura, así que micromail mantiene todo en tu propio dominio con un catch-all de Google Workspace que ya controlas.",
-      "El frontend sondea cada 5 segundos para actualizaciones en tiempo real del buzón, soporta configuraciones multidominio mediante variables de entorno, autentica el acceso a la API con claves configurables e incluye documentación interactiva de Scalar en `/docs` junto con una especificación OpenAPI 3.1.",
+      "Micromail es un servicio de correo temporal autogestionado para dominios propios.",
+      "Puede recibir mensajes mediante la API de Gmail o mediante Cloudflare Email Routing y Workers.",
+      "La aplicación Next.js ofrece bandejas temporales, acceso por API y documentación sin depender de un proveedor público de correo temporal.",
     ],
     languages: ["TypeScript", "CSS", "JavaScript"],
   },
@@ -171,9 +171,9 @@ export const softwareBatchB = {
   },
   protoncode: {
     paragraphs: [
-      "Protoncode es una aplicación de escritorio para Windows y Linux que prioriza la bandeja, que monitorea una sesión activa de Proton Mail y muestra notificaciones OTP enmascaradas cerca de la bandeja del sistema.",
-      "Abrir Proton Mail cada vez filtra códigos e interrumpe los flujos de trabajo, por lo que Protoncode mantiene una ventana oculta con superposiciones enmascaradas que solo revelan códigos cuando el usuario lo solicita.",
-      "El binario de Rust aloja webviews incrustados, engancha las claves de inicio automático y te permite revelar o copiar códigos sin abrir la bandeja de entrada.",
+      "Protoncode es una prueba de concepto de escritorio para mostrar códigos de Proton Mail ocultos en Windows y Linux.",
+      "Vigila una sesión de correo y ofrece controles para revelar o copiar códigos desde la bandeja del sistema.",
+      "El repositorio indica actualmente que la prueba de concepto no funciona.",
     ],
     languages: ["Rust"],
   },
@@ -203,9 +203,9 @@ export const softwareBatchB = {
   },
   raft: {
     paragraphs: [
-      "Raft es un CLI autohospedado para crear espacios de trabajo Linux persistentes en hosts Incus propios.",
-      "Incluye el alta remota de hosts y comandos para crear y detener espacios de trabajo, ejecutar comandos en ellos y conectarse por SSH; también permite transferir archivos y gestionar Docker, instantáneas y forks.",
-      "El CLI de Python prepara y verifica hosts Linux por SSH, y después gestiona contenedores Incus con controles de capacidad y discos persistentes. La documentación cubre el escritorio remoto y la recuperación de copias.",
+      "Raft crea y gestiona espacios de trabajo Linux privados en infraestructura propia.",
+      "Su CLI gestiona comandos, transferencia de archivos, instantáneas, bifurcaciones, Docker y escritorios privados en hosts Incus.",
+      "Los plugins de proveedores amplían las ubicaciones más allá de Incus y un servidor MCP integrado ofrece operaciones a los agentes.",
     ],
     languages: ["Python", "TypeScript", "JavaScript", "Shell", "CSS"],
   },

@@ -1,6 +1,38 @@
 import type { RepoDescription } from "../repo-description-types";
 
 export const softwareBatchC = {
+  "enquadre": {
+    paragraphs: [
+      "enquadre es una herramienta de capturas para Windows, macOS y Linux que funciona sin conexión.",
+      "Permite capturar regiones o ventanas, anotar imágenes, ocultar datos y copiar texto con OCR.",
+      "Una bandeja nativa y un editor independiente en Rust mantienen el flujo ligero y ágil.",
+    ],
+    languages: ["Rust", "C", "TypeScript", "JavaScript", "CSS", "HTML", "Swift", "Python", "Shell", "PowerShell", "NSIS", "MDX"],
+  },
+  "openvector": {
+    paragraphs: [
+      "openvector convierte imágenes ráster en vectores editables en tu dispositivo.",
+      "Su editor web, aplicación de escritorio, CLI y biblioteca de Node.js permiten trazar imágenes y exportar formatos vectoriales.",
+      "Un motor compartido en Rust ofrece trazado automático, control de paletas, edición de segmentos y eliminación de fondos.",
+    ],
+    languages: ["Rust", "C", "TypeScript", "JavaScript", "CSS", "HTML", "Python", "Shell", "PowerShell", "NSIS"],
+  },
+  "cllm": {
+    paragraphs: [
+      "cllm ejecuta modelos de pesos abiertos en GPU de Colab o Kaggle mediante una API local.",
+      "Ofrece interfaces compatibles con OpenAI y Anthropic para herramientas de programación, con un panel para modelos y ajustes de ejecución.",
+      "Esta bifurcación de kllm añade Colab y selección de GPU; el proyecto original aporta el relay, la integración con Kaggle y el panel.",
+    ],
+    languages: ["Python", "JavaScript", "HTML", "CSS", "Jinja", "Shell", "PowerShell", "Batchfile"],
+  },
+  "ableton-cli": {
+    paragraphs: [
+      "ableton-cli controla una sesión abierta de Ableton Live desde el terminal.",
+      "Permite consultar sesiones, crear pistas y clips, editar notas y controlar la reproducción mediante un Live Remote Script.",
+      "La CLI en Python es una bifurcación de Ableton MCP y se comunica directamente con el script sin necesitar un servidor MCP.",
+    ],
+    languages: ["Python"],
+  },
   "elevenlabs-cli": {
     paragraphs: [
       "ElevenLabs CLI lleva las herramientas de audio de la aplicación web de ElevenLabs al terminal mediante una sesión importada del navegador.",
@@ -147,9 +179,9 @@ export const softwareBatchC = {
   },
   tuireel: {
     paragraphs: [
-      "Tuireel ejecuta sesiones de terminal con scripts, captura fotogramas y renderiza demostraciones pulidas en MP4, WebM o GIF con cursores y efectos de sonido opcionales basados en configuraciones declarativas.",
-      "Grabar una demostración de terminal a mano significa hacer malabares con grabadoras de pantalla, superposiciones y tiempos inconsistentes en lugar de describir el flujo de antemano.",
-      "La CLI genera configuraciones JSONC, reproduce secuencias de pasos y compone superposiciones mediante perfiles y preajustes para que el vídeo final sea reproducible.",
+      "Tuireel es una prueba de concepto para grabar sesiones de terminal con scripts como vídeo.",
+      "Describe interacciones en un archivo de configuración, captura fotogramas e intenta generar demostraciones MP4, WebM o GIF con superposiciones opcionales.",
+      "El repositorio indica actualmente que la prueba de concepto no funciona.",
     ],
     languages: ["TypeScript", "JavaScript"],
   },
@@ -179,9 +211,9 @@ export const softwareBatchC = {
   },
   vapora: {
     paragraphs: [
-      "Vapora es una herramienta OSINT interactiva que mapea el grafo de amigos de una cuenta de Steam, enriquece los nodos con métricas y exporta CSV listos para Gephi, además de un informe de amigos probables.",
-      "Investigar comunidades a mano significa rastrear listas repetidamente y calcular manualmente la centralidad, lo que hace que el flujo de trabajo sea lento y propenso a errores.",
-      "El asistente recopila una clave API de Steam y un objetivo, ejecuta un BFS de profundidad limitada y anota cada nodo con etiquetas de grado, intermediación y comunidad antes de escribir las exportaciones.",
+      "Vapora permite explorar redes públicas de amigos de Steam desde una aplicación de escritorio, el navegador local o la CLI.",
+      "Permite analizar cuentas, consultar comunidades y nodos, comparar clasificaciones y revisar historiales por fecha.",
+      "Las tres interfaces comparten el escáner y los resultados guardados, con exportación a JSON, CSV para Gephi y bóvedas de Obsidian.",
     ],
     languages: ["Python"],
   },
@@ -267,9 +299,9 @@ export const softwareBatchC = {
   },
   "telnyx-voice-agent": {
     paragraphs: [
-      "Telnyx-voice-agent es un agente de voz saliente que realiza llamadas telefónicas, permite que un asistente de IA gestionado lleve la conversación y mantiene al operador dentro del circuito de aprobación.",
-      "Las llamadas totalmente autónomas pueden tomar decisiones importantes sin supervisión humana, mientras que llamar manualmente pierde la velocidad y consistencia de un asistente, por lo que este proyecto deja al operador a una notificación de cada paso sensible.",
-      "El servicio en Python usa Telnyx Call Control y webhooks de AI Assistant, acciones push de ntfy para aprobar, denegar y responder, verificación Ed25519, endpoints protegidos con bearer y persistencia SQLite para llamadas, transcripciones y grabaciones de doble canal.",
+      "Telnyx Voice Agent es un experimento de llamadas salientes con aprobación de un operador que funciona parcialmente.",
+      "Realiza llamadas mediante Telnyx y envía las decisiones sensibles al operador mediante notificaciones.",
+      "El servicio en Python gestiona webhooks, registros, transcripciones y grabaciones; el repositorio indica que funciona parcialmente.",
     ],
     languages: ["Python", "Dockerfile"],
   },

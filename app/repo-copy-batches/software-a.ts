@@ -11,9 +11,9 @@ export const softwareBatchA = {
   },
   akron: {
     paragraphs: [
-      "Akron es un menú de mods de práctica y utilidad para Celeste, ejecutándose dentro de Everest con un overlay dentro del juego para routing, visibilidad del HUD, captura, compartir setups y estado de intentos.",
-      "Las herramientas de jugador normalmente están repartidas entre menús separados y utilidades externas, así que Akron consolida herramientas de startpos, helpers de reintento, controles de frames y timescale, y utilidades de room-lab en un solo overlay accesible con Tab.",
-      "Está construido en C# como un mod de Everest .NET, se integra con mods externos como Speedrun Tool, CelesteTAS y Extended Variant Mode, y soporta setups .akr compartibles para configuraciones personales y comunitarias."
+      "Akron es un menú de práctica y utilidades para Celeste, creado para Everest.",
+      "Su interfaz reúne posiciones de inicio, ayudas de reintento, controles de fotogramas, herramientas de HUD y configuraciones compartibles.",
+      "El desarrollo ha terminado por tiempo indefinido; el código y las versiones existentes siguen disponibles.",
     ],
     languages: ["C#", "JavaScript", "Shell", "PowerShell"]
   },
@@ -129,11 +129,11 @@ export const softwareBatchA = {
     ],
     languages: ["TypeScript", "Dockerfile"],
   },
-  codexport: {
+  canonfig: {
     paragraphs: [
-      "codexport replica una configuración Codex canónica desde una máquina maestra a seguidores a través de un servicio HTTP accesible por Tailscale, manteniendo una única fuente de verdad sin comprometer secretos en GitHub.",
-      "Los operadores que mantienen configuraciones afinadas en una máquina necesitan los mismos ajustes en otras, pero copiar archivos de autenticación en texto plano o sincronizar repos manualmente no escala.",
-      "El maestro sirve un paquete con hash de contenido que incluye configuración, hooks, definiciones MCP y habilidades; los seguidores fijan la huella, descargan actualizaciones al inicio de sesión y reparan las rutas MCP automáticamente.",
+      "Canonfig mantiene sincronizada la configuración de agentes de IA en Linux, macOS y Windows.",
+      "Permite definir instrucciones, habilidades, hooks, servidores MCP, ajustes y recetas de herramientas una vez y aplicarlos a los agentes compatibles.",
+      "La CLI en TypeScript también sincroniza la configuración de origen con otras máquinas y separa los elementos locales.",
     ],
     languages: ["JavaScript", "TypeScript"],
   },
@@ -163,9 +163,9 @@ export const softwareBatchA = {
   },
   "elevenlabs-webui": {
     paragraphs: [
-      "elevenlabs-webui-client es un paquete Python ligero que reutiliza el flujo de autenticación de la interfaz de usuario web de ElevenLabs para exponer operaciones de TTS basadas en tokens de actualización fuera del navegador.",
-      "El paquete está diseñado para configuraciones que dependen de credenciales de estilo WebUI en lugar de la API pública, con soporte para tokens de actualización de Firebase, extracción opcional de perfiles de navegador y ayudantes de CLI.",
-      "La CLI envuelve el proceso de autenticación, transmite la salida MP3 con alineación de tiempo y rota las credenciales mientras mantiene inactivo el fallback opcional de xi-api-key."
+      "elevenlabs-webui-client es un cliente de Python para la autenticación web de ElevenLabs que ya no recibe mantenimiento.",
+      "Se creó para usar tokens de sesión del navegador en operaciones de texto a voz fuera de la aplicación web.",
+      "El repositorio indica actualmente que el cliente no funciona.",
     ],
     languages: ["Python"]
   },

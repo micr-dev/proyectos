@@ -1,5 +1,9 @@
 # Repo List
 ## Software
+enquadre
+openvector
+cllm
+ableton-cli
 aesthetics-judge
 akron
 akron-discord
@@ -19,7 +23,7 @@ chalcopyrite
 cinco
 cloudssh
 codex-live-voice
-codexport
+canonfig
 crabbox-template-boxes
 dialogue-textbox
 DXFtoIRL
@@ -125,6 +129,7 @@ namecheap-mcp
 perplexity-mcp
 
 ## Habilidades
+skills
 claude-skills
 grill-with-facts
 gsap-skills

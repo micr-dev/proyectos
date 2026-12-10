@@ -3,9 +3,9 @@ import type { RepoDescription } from "../repo-description-types";
 export const micrMs26Batch = {
   "m-d/about": {
     paragraphs: [
-      "About reúne la biografía, la cronología y el texto de apoyo que la escena de Spline en micr.dev muestra en la sección \"about\" del portafolio 3D.",
-      "Separar esa narrativa permite tratar la biografía, la línea temporal y el texto específico de la escena como una capa propia, en vez de mezclarlo todo en el repositorio principal de aterrizaje.",
-      "El repositorio mantiene el mismo embed de Spline, los fragmentos de texto y los activos estáticos sincronizados con el resto de micr.dev para que la sección \"about\" cargue al instante y con el estilo correcto."
+      "About es un portafolio y archivo personal de intereses, gustos y referencias.",
+      "Su diseño adaptable presenta el contenido del perfil desde un único archivo de datos.",
+      "El sitio utiliza HTML, CSS y JavaScript sin frameworks ni paso de compilación.",
     ],
     languages: ["JavaScript", "CSS", "HTML"]
   },
@@ -27,9 +27,9 @@ export const micrMs26Batch = {
   },
   "m-d/micr.dev": {
     paragraphs: [
-      "micr.dev es el pequeño portafolio 3D hecho con Spline que sirve la página principal con sus efectos ópticos y el trabajo de cámara marcado por la escena.",
-      "Es la puerta de entrada al portafolio, así que la escena 3D, los activos y el texto principal conviven y se ajustan como una única experiencia.",
-      "El repositorio entrega la escena de Spline, la copia adaptada para Chrome y una build pensada para aceleración por hardware, de modo que el sitio vaya fluido cuando esa aceleración está disponible."
+      "Room es un portafolio 3D interactivo construido con un renderizador independiente de Three.js.",
+      "Conserva la habitación original, las interacciones, los medios y las rutas auxiliares sin depender del motor de Spline.",
+      "El repositorio contiene la escena optimizada, los recursos y la compilación del sitio; la versión original de Spline permanece en la rama legacy.",
     ],
     languages: ["JavaScript", "HTML"]
   },
@@ -51,9 +51,9 @@ export const micrMs26Batch = {
   },
   "m-d/quarzite": {
     paragraphs: [
-      "Quarzite almacena los activos de la galería y el texto contextual que micr.dev muestra en su escaparate especializado.",
-      "Quarzite tiene su propio lenguaje visual y su propio contexto, así que la galería, las exportaciones y el texto de apoyo viven en un repositorio dedicado en vez de quedar diluidos dentro del sitio principal.",
-      "El repositorio reutiliza las mismas exportaciones de Spline, activos estáticos y hooks de scripting para que la escena de Quarzite salga con la cámara, la iluminación y la tipografía previstas."
+      "Quarzite es una web dedicada a un personaje y a las obras encargadas sobre él.",
+      "Combina una galería con un modelo 3D interactivo y adapta el diseño a dispositivos móviles.",
+      "El sitio utiliza JavaScript, HTML y CSS, Three.js para el visor 3D y archivos JSON para el contenido de la galería.",
     ],
     languages: ["JavaScript", "HTML", "CSS", "TypeScript"]
   },

@@ -1,6 +1,14 @@
 import type { RepoDescription } from "../repo-description-types";
 
 export const mcpsSkillsBatch = {
+  "skills": {
+    paragraphs: [
+      "Una colección de habilidades para agentes creada por Microck.",
+      "Las habilidades cubren la investigación con fuentes externas y la creación de widgets de iPhone para consultar el uso de servicios.",
+      "La colección se instala con la CLI de skills y sus instrucciones se cargan en un agente compatible.",
+    ],
+    languages: ["Python"],
+  },
   "camofox-mcp": {
     paragraphs: [
       "camofox-mcp expone el flujo de trabajo completo del navegador camofox, incluyendo pestañas, navegación, interacción, instantáneas, importación de cookies y macros, como herramientas MCP dedicadas.",
@@ -35,9 +43,9 @@ export const mcpsSkillsBatch = {
   },
   "kagi-mcp": {
     paragraphs: [
-      "kagi-mcp es un pequeño servidor Rust que envuelve el binario kagi-cli existente y ofrece herramientas de búsqueda, asistente, traducción, resumen, noticias y enriquecimiento a través de MCP.",
-      "Los clientes lo requerían porque duplicar la lógica de la CLI para MCP rompería la paridad con las credenciales, pero aún necesitaban un punto final local que pudieran generar desde Claude, Zed u OpenCode.",
-      "Se mantiene mínimo al generar `kagi` para cada llamada, analizando la salida JSON que la CLI ya emite y respetando los tokens de sesión o API configurables, además de las anulaciones de tiempo de espera.",
+      "kagi-mcp es un wrapper MCP en Rust para kagi-cli que ya no recibe mantenimiento.",
+      "Expone búsquedas, Assistant, traducción, resúmenes, noticias y otras funciones de la CLI a clientes MCP.",
+      "El repositorio recomienda el comando integrado kagi mcp como servidor mantenido.",
     ],
     languages: ["Rust"],
   },
@@ -67,9 +75,9 @@ export const mcpsSkillsBatch = {
   },
   "gitquarry-mcp": {
     paragraphs: [
-      "gitquarry-mcp es un servidor MCP stdio en Rust que envuelve el CLI de gitquarry, exponiendo herramientas de búsqueda, inspección, árbol, código y autenticación sin reimplementar la lógica del producto.",
-      "Los clientes MCP necesitaban la búsqueda estructurada y la inspección de código de gitquarry en su bucle de herramientas, pero duplicar el comportamiento del CLI en proceso rompería la paridad con las credenciales y las actualizaciones.",
-      "Usa rmcp con JSON Schema generado automáticamente a partir de tipos Rust, invoca el binario gitquarry instalado y expone todos los parámetros como argumentos nativos de MCP.",
+      "gitquarry-mcp es un wrapper MCP en Rust para la CLI de gitquarry que ha quedado obsoleto.",
+      "Expone la búsqueda e inspección de repositorios a clientes MCP mediante la CLI instalada.",
+      "El sustituto mantenido es el comando integrado gitquarry mcp, que mantiene alineadas las versiones del servidor y la CLI.",
     ],
     languages: ["Rust"],
   },
@@ -107,9 +115,9 @@ export const mcpsSkillsBatch = {
   },
   "tailor-coderabbit-config": {
     paragraphs: [
-      "tailor-coderabbit-config es una habilidad de Codex que construye y calibra el archivo .coderabbit.yaml de un repositorio para las revisiones de CodeRabbit.",
-      "La configuración manual suele generar comentarios de revisión ruidosos o irrelevantes, por lo que la habilidad trata el config como un artefacto de ingeniería que se ajusta según datos de revisiones reales.",
-      "Mapea los límites de confianza y la CI del repositorio, obtiene el esquema en vivo y analiza revisiones representativas para clasificar los resultados como señal, ruido u omisiones.",
+      "tailor-coderabbit-config es una habilidad de Codex para crear y ajustar la configuración de CodeRabbit de un repositorio.",
+      "Admite configuración en YAML y TypeScript y parte de las necesidades reales de revisión del proyecto.",
+      "La habilidad consulta el esquema vigente, analiza límites de confianza y CI, y ajusta la configuración según las revisiones.",
     ],
     languages: ["Markdown"],
   },
