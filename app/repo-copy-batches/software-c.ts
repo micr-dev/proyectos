@@ -1,6 +1,14 @@
 import type { RepoDescription } from "../repo-description-types";
 
 export const softwareBatchC = {
+  quotanerf: {
+    paragraphs: [
+      "quotanerf muestra cuánto trabajo permite hacer un uno por ciento de la cuota de un plan de programación con IA a lo largo del tiempo.",
+      "Sus gráficos públicos comparan el uso de Codex, Claude Code y Antigravity con informes de una CLI de participación voluntaria.",
+      "El recolector comparte estadísticas de uso sin subir prompts, código, nombres de archivos ni credenciales.",
+    ],
+    languages: ["TypeScript", "Go", "JavaScript", "CSS", "Python", "HTML"],
+  },
   reacted: {
     paragraphs: [
       "Reacted es una web bilingüe que explora cómo reaccionó la gente en X al uso de IA en videojuegos.",
