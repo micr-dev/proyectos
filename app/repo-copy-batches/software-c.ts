@@ -3,49 +3,49 @@ import type { RepoDescription } from "../repo-description-types";
 export const softwareBatchC = {
   quotanerf: {
     paragraphs: [
-      "quotanerf muestra cuánto trabajo permite hacer un uno por ciento de la cuota de un plan de programación con IA a lo largo del tiempo.",
-      "Sus gráficos públicos comparan el uso de Codex, Claude Code y Antigravity con informes de una CLI de participación voluntaria.",
-      "El recolector comparte estadísticas de uso sin subir prompts, código, nombres de archivos ni credenciales.",
+      "quotanerf sigue cuánto trabajo permite hacer un uno por ciento de la cuota de un plan de programación con IA a lo largo del tiempo, con informes de Codex, Claude Code y Antigravity.",
+      "Sus gráficos públicos permiten comparar lecturas a lo largo del tiempo y ver si la misma cantidad de tokens consume más cuota del plan. Cualquiera puede consultar los datos sin instalar el recolector.",
+      "Una CLI de participación voluntaria recoge lecturas de cuota y datos de uso, y firma cada informe en el dispositivo. Los prompts, el código, los nombres de archivos, las credenciales y las claves privadas no salen del equipo.",
     ],
     languages: ["TypeScript", "Go", "JavaScript", "CSS", "Python", "HTML"],
   },
   reacted: {
     paragraphs: [
-      "Reacted es una web bilingüe que explora cómo reaccionó la gente en X al uso de IA en videojuegos.",
-      "Agrupa los posts recopilados por postura y argumento, con filtros y resúmenes visuales para cada estudio.",
-      "La web explica el método de recogida y etiquetado, las decisiones de privacidad y los límites junto a los datos.",
+      "Reacted es una web bilingüe que estudia cómo reaccionó la gente en X al uso de IA en videojuegos, mediante recopilaciones separadas de publicaciones públicas.",
+      "Cada estudio agrupa los posts por postura y argumento, con filtros y resúmenes visuales que permiten explorar las respuestas en lugar de depender de una sola cifra.",
+      "La web explica cómo se recopilaron y etiquetaron los posts, las decisiones de privacidad y los límites de los datos. Los conjuntos de datos y sus anotaciones también están disponibles para su consulta.",
     ],
     languages: ["JavaScript", "CSS", "HTML"],
   },
   "enquadre": {
     paragraphs: [
-      "enquadre es una herramienta de capturas para Windows, macOS y Linux que funciona sin conexión.",
-      "Permite capturar regiones o ventanas, anotar imágenes, ocultar datos y copiar texto con OCR.",
-      "Una bandeja nativa y un editor independiente en Rust mantienen el flujo ligero y ágil.",
+      "enquadre es una herramienta de capturas para Windows, macOS y Linux que funciona sin conexión y se centra en capturar la pantalla sin exigir una cuenta en la nube ni una suite de grabación.",
+      "Permite seleccionar una ventana, un panel o una región, ajustar sus límites y copiar, guardar o anotar la captura. El editor incluye flechas, texto, ocultación de datos y pasos numerados, y el OCR sin conexión copia texto de la imagen.",
+      "La bandeja nativa funciona por separado del editor GPUI en Rust, que puede cerrarse y liberar la captura cuando ya no hace falta. La copia y el guardado rápidos pueden terminar la captura al soltar el ratón.",
     ],
     languages: ["Rust", "C", "TypeScript", "JavaScript", "CSS", "HTML", "Swift", "Python", "Shell", "PowerShell", "NSIS", "MDX"],
   },
   "openvector": {
     paragraphs: [
-      "openvector convierte imágenes ráster en vectores editables en tu dispositivo.",
-      "Su editor web, aplicación de escritorio, CLI y biblioteca de Node.js permiten trazar imágenes y exportar formatos vectoriales.",
-      "Un motor compartido en Rust ofrece trazado automático, control de paletas, edición de segmentos y eliminación de fondos.",
+      "openvector convierte imágenes ráster como PNG y JPEG en vectores editables, con un trazado que se ejecuta en el dispositivo sin subir las imágenes a un servidor.",
+      "El editor ofrece trazado automático, paletas manuales, edición de segmentos y eliminación de fondos. Permite exportar SVG, PDF, EPS, AI, DXF y EMF, además de imágenes ráster, y admite conversiones por lotes.",
+      "Un mismo motor en Rust alimenta la aplicación de escritorio, el editor web, la CLI y la biblioteca de Node.js. La versión web compila el editor GPUI a WebAssembly, mientras las demás interfaces acercan el motor a usuarios de escritorio y scripts.",
     ],
     languages: ["Rust", "C", "TypeScript", "JavaScript", "CSS", "HTML", "Python", "Shell", "PowerShell", "NSIS"],
   },
   "cllm": {
     paragraphs: [
-      "cllm ejecuta modelos de pesos abiertos en GPU de Colab o Kaggle mediante una API local.",
-      "Ofrece interfaces compatibles con OpenAI y Anthropic para herramientas de programación, con un panel para modelos y ajustes de ejecución.",
-      "Esta bifurcación de kllm añade Colab y selección de GPU; el proyecto original aporta el relay, la integración con Kaggle y el panel.",
+      "cllm ejecuta modelos de pesos abiertos en GPU de Colab o Kaggle mediante una pasarela local con API compatibles con OpenAI y Anthropic para herramientas de programación y otros clientes.",
+      "La pasarela ofrece una única dirección mientras los trabajos de GPU arrancan, se detienen o rotan. Su CLI permite elegir modelos, consultar el estado, preparar una sesión y liberar las GPU cuando ya no se necesitan.",
+      "El proyecto nació como una bifurcación de kllm y añade un proveedor de Colab junto al de Kaggle. Un proceso en TypeScript se ejecuta desde un pequeño punto de entrada en un notebook de Python, con adaptadores opcionales para motores de modelos.",
     ],
     languages: ["Python", "JavaScript", "HTML", "CSS", "Jinja", "Shell", "PowerShell", "Batchfile"],
   },
   "ableton-cli": {
     paragraphs: [
-      "ableton-cli controla una sesión abierta de Ableton Live desde el terminal.",
-      "Permite consultar sesiones, crear pistas y clips, editar notas y controlar la reproducción mediante un Live Remote Script.",
-      "La CLI en Python es una bifurcación de Ableton MCP y se comunica directamente con el script sin necesitar un servidor MCP.",
+      "ableton-cli controla una sesión abierta de Ableton Live desde el terminal y se conecta directamente a un Live Remote Script sin necesitar un servidor MCP, un cliente de IA ni una cuenta.",
+      "Permite consultar sesiones, crear pistas y clips, editar notas MIDI y controlar la reproducción. Los comandos devuelven JSON para scripts, y las herramientas opcionales pueden analizar audio o previsualizar ediciones MIDI sin conexión.",
+      "La CLI en Python es una bifurcación de Ableton MCP. Se comunica con el Remote Script mediante una conexión TCP local; el puerto del script no tiene autenticación y está pensado para permanecer en loopback.",
     ],
     languages: ["Python"],
   },
@@ -67,49 +67,49 @@ export const softwareBatchC = {
   },
   "xianyu-cli": {
     paragraphs: [
-      "xianyu-cli es un cliente de terminal no oficial para Xianyu (Goofish).",
-      "Permite buscar anuncios, consultar artículos y vendedores, y ver tu cuenta, anuncios y favoritos.",
-      "La CLI en Go integra su motor de sesión y devuelve JSON por defecto para scripts y agentes.",
+      "xianyu-cli es un cliente de terminal no oficial para Xianyu, también conocido como Goofish, que permite consultar el mercado de segunda mano desde scripts o desde la consola.",
+      "Permite buscar en el catálogo con filtros, consultar el precio, los detalles y el vendedor de un anuncio, y ver el perfil, los anuncios y los favoritos de la propia cuenta. La salida JSON permite usar los resultados con otras herramientas.",
+      "La CLI en Go integra su motor de sesión en las versiones publicadas y se distribuye para Windows, macOS y Linux. Lleva las consultas al terminal sin tener que abrir la aplicación del móvil para cada búsqueda.",
     ],
     languages: ["Go", "Makefile"],
   },
   "vinted-cli": {
     paragraphs: [
-      "vinted-cli es un cliente de terminal no oficial para Vinted.",
-      "Permite buscar en el catálogo, seguir búsquedas y artículos, y escribir a vendedores desde tu cuenta.",
-      "La CLI está hecha en Go, importa las cookies del navegador y devuelve JSON por defecto para scripts y agentes.",
+      "vinted-cli es un cliente de terminal no oficial para buscar en Vinted, seguir la actividad del mercado y escribir a vendedores desde la propia cuenta.",
+      "Las búsquedas usan filtros del catálogo y los seguimientos pueden detectar cambios en búsquedas, artículos y usuarios. La salida de la CLI permite trabajar con scripts en lugar de comprobar cada resultado a mano en el navegador.",
+      "La CLI en Go importa las cookies del navegador en vez de pedir una contraseña y se distribuye como un único ejecutable. También ofrece un inicio de sesión asistido por navegador con Chrome o Chromium.",
     ],
     languages: ["Go"],
   },
   "reddit-cli": {
     paragraphs: [
-      "reddit-cli es una herramienta de terminal de solo lectura para investigar Reddit.",
-      "Busca en comunidades, lee hilos de comentarios y explora usuarios mediante la API de Reddit o el archivo Arctic Shift.",
-      "La CLI en Rust guarda los datos obtenidos en SQLite para buscarlos sin conexión y ofrece salida JSON para scripts y agentes.",
+      "reddit-cli es una herramienta de terminal de solo lectura para investigar Reddit sin publicar, votar ni modificar una cuenta.",
+      "Permite buscar en varias comunidades, consultar usuarios y leer hilos de comentarios, incluidas las respuestas ocultas tras «cargar más». El archivo Arctic Shift ofrece otra fuente para buscar por fecha, autor o texto de comentario.",
+      "La CLI en Rust guarda los datos consultados en SQLite para buscarlos sin conexión y devuelve JSON estructurado para scripts y agentes. El acceso directo a Reddit usa credenciales de aplicación; las consultas al archivo no las necesitan.",
     ],
     languages: ["Rust", "JavaScript", "Nix", "Shell", "Makefile"],
   },
   cloudssh: {
     paragraphs: [
-      "cloudssh ofrece máquinas virtuales desechables de Codex Cloud como espacios de trabajo accesibles por SSH.",
-      "Se puede usar como proveedor de Sandbox SDK o ubicación de Raft para crear, conectar y destruir espacios de trabajo.",
-      "El proveedor en TypeScript usa el asistente workssh y admite reconexión y un mantenimiento opcional que solo reanuda sesiones.",
+      "cloudssh permite usar máquinas virtuales desechables de Codex Cloud como espacios de trabajo SSH mediante un proveedor de Sandbox SDK o una ubicación de Raft.",
+      "Una herramienta puede crear un espacio, conectarse, ejecutar trabajo y destruirlo al terminar, sin tratar un entorno existente como desechable. También admite la reconexión a un espacio de trabajo.",
+      "El proveedor en TypeScript utiliza el auxiliar workssh y admite una señal opcional para mantener activa una sesión reanudable. No compra créditos ni modifica entornos existentes.",
     ],
     languages: ["TypeScript", "Python", "JavaScript"],
   },
   tabmap: {
     paragraphs: [
-      "Tabmap es una extensión para Chromium que agrupa pestañas relacionadas con Codex o un modelo compatible con OpenAI.",
-      "Permite revisar, renombrar y modificar los grupos antes de aplicarlos, y clasificar nuevas pestañas sin volver a procesar las anteriores.",
-      "Usa una barra lateral de Manifest V3 y ofrece un conector opcional para Codex o una API compatible con OpenAI.",
+      "Tabmap es una extensión para Chromium que usa Codex o un modelo compatible con OpenAI para proponer grupos de pestañas relacionadas en la ventana actual.",
+      "Permite revisar los grupos propuestos, cambiarles el nombre, fusionarlos y mover pestañas antes de aplicar el resultado. Las pestañas fijadas o ya agrupadas se mantienen en su sitio y las nuevas se pueden clasificar sin repetir las anteriores.",
+      "La extensión Manifest V3 presenta el flujo en un panel lateral. Puede usar un conector local de Codex opcional o conectarse directamente a una API compatible con OpenAI.",
     ],
     languages: ["TypeScript", "CSS", "HTML"],
   },
   logos: {
     paragraphs: [
-      "Logo Archive es una colección de unas 7.300 marcas y símbolos históricos de dos obras de referencia publicadas en 1973.",
-      "Permite explorar las marcas en un lienzo infinito con efecto ojo de pez o buscar en el índice por empresa, actividad, diseñador, país y año.",
-      "El sitio estático combina una vista con Canvas y WebGL, créditos digitalizados y una skill para que agentes diseñen logotipos.",
+      "Logo Archive es una colección navegable de unas 7.300 marcas y símbolos históricos digitalizados de dos series de libros de referencia publicados en 1973.",
+      "La web permite explorar las marcas en un lienzo infinito con efecto ojo de pez o buscar en los créditos por empresa, actividad, diseñador, país y año. Los créditos proceden de fuentes digitalizadas y pueden contener errores.",
+      "Una interfaz estática con Canvas y WebGL muestra el archivo, y una skill para agentes lo consulta como referencia de diseño. La colección es una referencia no comercial de historia del diseño, sin respaldo de los titulares de las marcas.",
     ],
     languages: ["Python", "HTML", "JavaScript"],
   },
