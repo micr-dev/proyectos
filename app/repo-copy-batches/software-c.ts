@@ -33,14 +33,6 @@ export const softwareBatchC = {
     ],
     languages: ["TypeScript", "JavaScript", "Python", "CSS", "HTML"],
   },
-  "tierlist": {
-    paragraphs: [
-      "AI Tierlist es una herramienta web para clasificar modelos de IA y entornos de programación, con la opción de crear una lista personalizada.",
-      "Permite arrastrar elementos entre niveles, ajustar la lista y añadir logos propios para adaptar la clasificación a cada comparación. El resultado se puede exportar como PNG para compartirlo.",
-      "La web está construida como una página estática, por lo que la interfaz de clasificación funciona en el navegador sin instalar otra aplicación.",
-    ],
-    languages: ["HTML", "Python"],
-  },
   "minecut-resolve": {
     paragraphs: [
       "minecut para DaVinci Resolve encuentra roturas y colocaciones de bloques en grabaciones de Minecraft y convierte los momentos elegidos en una nueva línea de tiempo.",

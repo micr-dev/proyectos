@@ -103,7 +103,6 @@ t3-chat-zipper
 tabmap
 tailstick
 telnyx-voice-agent
-tierlist
 traccia
 tuireel
 tuneport
