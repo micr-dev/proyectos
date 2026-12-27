@@ -19,16 +19,19 @@ cat-monitor
 Celeste-QuartzSkin
 chalcopyrite
 cinco
+clept
 cllm
 cloudssh
 codex-live-voice
 crabbox-template-boxes
 dialogue-textbox
 DXFtoIRL
+ekorre
 elevenlabs-cli
 elevenlabs-webui
 enquadre
 galleton
+geekhack-cli
 gitbanana
 github-open-counts-script
 gitquarry
@@ -38,6 +41,7 @@ goofish-watcher
 handy-codex
 hermes-dayshift
 hermes-nightshift
+iphone-look
 kagi-cli
 kefine-website
 keyflare-qmk-tool
@@ -56,6 +60,7 @@ m-d/quarzite
 m-d/thinko
 m-d/tokens
 micromail
+minecut-resolve
 moji
 ms26/bansho
 ms26/delvn
@@ -85,6 +90,7 @@ revisor
 rosario
 scudo
 semrush-cli
+sheepit-cli
 simple-pool
 sincronizado
 solecist
@@ -97,10 +103,12 @@ t3-chat-zipper
 tabmap
 tailstick
 telnyx-voice-agent
+tierlist
 traccia
 tuireel
 tuneport
 tupac
+turing-eyes
 UndyingTerminal
 upstash-keepalive
 vapora

@@ -1,6 +1,70 @@
 import type { RepoDescription } from "../repo-description-types";
 
 export const softwareBatchC = {
+  "clept": {
+    paragraphs: [
+      "clept es una aplicación de historial del portapapeles para Windows, macOS y Linux que se abre cerca del lugar donde escribes.",
+      "Permite buscar y fijar texto, contenido con formato, imágenes y archivos, o seleccionar varios elementos para pegarlos en orden. Los límites de retención y el modo solo en memoria permiten controlar qué se conserva.",
+      "El historial se cifra en disco con una clave guardada en el almacén de credenciales del sistema. La aplicación omite las copias que los gestores de contraseñas marcan como privadas y no hace conexiones de red.",
+    ],
+    languages: ["Rust", "TypeScript", "JavaScript", "CSS", "Python", "Shell", "PowerShell", "NSIS", "MDX"],
+  },
+  "ekorre": {
+    paragraphs: [
+      "ekorre dirige el tráfico del equipo a través de proxies que ya tiene el usuario, sin vender un servicio de proxy.",
+      "Un túnel TUN local envía el tráfico de las aplicaciones por un proxy HTTP, HTTPS, SOCKS4a o SOCKS5. Un cortafuegos bloquea el tráfico directo si se pierde la conexión, dentro de los límites de cada plataforma documentados por el proyecto.",
+      "La aplicación de escritorio y la CLI permiten importar proxies, comprobar sus salidas y elegir países. Una extensión de navegador también puede usar un país distinto al del resto del equipo.",
+    ],
+    languages: ["Rust", "TypeScript", "JavaScript", "CSS", "HTML", "Shell", "PowerShell", "NSIS", "MDX"],
+  },
+  "iphone-look": {
+    paragraphs: [
+      "iPhone Look procesa renders de Blender para darles un aspecto parecido al de las fotos de un iPhone. Se puede usar como complemento de Blender, herramienta de línea de comandos o biblioteca de Python.",
+      "El procesamiento ajusta exposición, tonos, nitidez y ruido con parámetros calibrados a partir de fotos reales de un iPhone 15 Pro Max. Siempre parte del render original, por lo que se pueden cambiar los ajustes sin volver a procesar el resultado anterior.",
+      "El proyecto implementa una aproximación propia, no el procesamiento cerrado de Apple. La documentación explica las mediciones, las diferencias conocidas y los ajustes de render recomendados.",
+    ],
+    languages: ["Python", "Swift"],
+  },
+  "turing-eyes": {
+    paragraphs: [
+      "Turing Eyes es una extensión de navegador que estima si las publicaciones y el texto seleccionado muestran señales de escritura con IA.",
+      "El usuario elige qué sitios compatibles analizar y puede consultar las puntuaciones de humano, asistido e IA. El proyecto advierte de que las puntuaciones describen el texto, no a su autor, y no deben usarse como única prueba contra una persona.",
+      "Un modelo descargado se ejecuta localmente en el navegador mediante WebGPU, por lo que el texto analizado y los resultados permanecen en el dispositivo. Está disponible para Chrome y Firefox.",
+    ],
+    languages: ["TypeScript", "JavaScript", "Python", "CSS", "HTML"],
+  },
+  "tierlist": {
+    paragraphs: [
+      "AI Tierlist es una herramienta web para clasificar modelos de IA y entornos de programación, con la opción de crear una lista personalizada.",
+      "Permite arrastrar elementos entre niveles, ajustar la lista y añadir logos propios para adaptar la clasificación a cada comparación. El resultado se puede exportar como PNG para compartirlo.",
+      "La web está construida como una página estática, por lo que la interfaz de clasificación funciona en el navegador sin instalar otra aplicación.",
+    ],
+    languages: ["HTML", "Python"],
+  },
+  "minecut-resolve": {
+    paragraphs: [
+      "minecut para DaVinci Resolve encuentra roturas y colocaciones de bloques en grabaciones de Minecraft y convierte los momentos elegidos en una nueva línea de tiempo.",
+      "Un modelo de visión local analiza la zona alrededor de la mira. El usuario puede revisar las detecciones, filtrar tipos de bloques y ajustar la duración de los clips antes de crear una línea de tiempo con los archivos originales y el audio vinculado.",
+      "El proyecto funciona con Resolve Free y Studio, y puede exportar una línea de tiempo OTIO cuando no se dispone de integración directa. El análisis funciona sin conexión y no modifica la línea de tiempo original.",
+    ],
+    languages: ["Python", "Rust", "JavaScript", "CSS", "HTML", "Lua", "Swift", "C#", "Shell", "Batchfile"],
+  },
+  "sheepit-cli": {
+    paragraphs: [
+      "sheepit-cli es un cliente de terminal no oficial para la granja de renderizado SheepIt de Blender, que reúne la obtención de puntos y la gestión de proyectos en una herramienta.",
+      "Ejecuta el cliente oficial en segundo plano para ganar puntos y permite enviar proyectos de Blender, seguir su progreso y descargar los fotogramas terminados. Un modo nocturno puede cerrar aplicaciones elegidas antes de renderizar y volver a abrirlas después.",
+      "La CLI es compatible con macOS, Windows y Linux. Usa galleton para renovar la sesión web de las operaciones de proyectos, mientras que el cliente oficial renderiza para otros usuarios.",
+    ],
+    languages: ["TypeScript", "JavaScript", "CSS", "MDX"],
+  },
+  "geekhack-cli": {
+    paragraphs: [
+      "geekhack-cli es un cliente de terminal no oficial y de solo lectura para el foro de teclados mecánicos Geekhack.",
+      "Permite buscar publicaciones por términos, autor, sección o fecha, listar secciones y leer hilos completos de varias páginas. La salida conserva enlaces, citas y adjuntos, y ofrece JSON para scripts y agentes.",
+      "La CLI de Python usa el buscador del propio foro. Cuando Geekhack presenta su desafío para invitados, una persona debe responderlo; la herramienta no lo resuelve automáticamente.",
+    ],
+    languages: ["Python"],
+  },
   quotanerf: {
     paragraphs: [
       "quotanerf sigue cuánto trabajo permite hacer un uno por ciento de la cuota de un plan de programación con IA a lo largo del tiempo, con informes de Codex, Claude Code y Antigravity.",
